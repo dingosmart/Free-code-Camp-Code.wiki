@@ -7,7 +7,9 @@ Build a CodePen.io app that successfully reverse-engineers this: http://codepen.
 2. You may use whichever libraries or APIs you need.
 3. Reverse engineer the example project's functionality, and also feel free to personalize it.
 
-#что можно использовать:
+#Дополнительно, что можно использовать:
+Видео как всё собрать https://www.youtube.com/watch?v=dzDxPXd28fM
+
 API для погоды
 
 yandex (XML)
