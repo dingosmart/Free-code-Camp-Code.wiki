@@ -27,6 +27,8 @@ Total:
 #почитать - посмотреть
 [angular](http://campus.codeschool.com/courses/shaping-up-with-angular-js/level/1/section/1/video/1)http://campus.codeschool.com/courses/shaping-up-with-angular-js/level/1/section/1/video/1
 
+
+Для просмотра JSON  данных надо установить расширение в гугл хроме https://github.com/gildas-lormeau/JSONView-for-Chrome [просмоторщик JSON](https://github.com/gildas-lormeau/JSONView-for-Chrome)
 API для погоды
 
 yandex (XML)
