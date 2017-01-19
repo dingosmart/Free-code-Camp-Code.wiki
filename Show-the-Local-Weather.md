@@ -31,6 +31,9 @@ Total:
 Для просмотра JSON  данных надо установить расширение в гугл хроме https://github.com/gildas-lormeau/JSONView-for-Chrome [просмоторщик JSON](https://github.com/gildas-lormeau/JSONView-for-Chrome)
 API для погоды
 
+Качать тут [тута](https://github.com/gildas-lormeau/JSONView-for-Chrome)
+
+#источники данных погоды
 yandex (XML)
 
 статья с описанием - http://habrahabr.ru/post/233243/
