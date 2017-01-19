@@ -24,6 +24,9 @@ Total:
 Видео как всё собрать видеоролик https://www.youtube.com/watch?v=dzDxPXd28fM
 На Github: https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Zipline-Show-the-Local-Weather
 
+#почитать - посмотреть
+[angular](http://campus.codeschool.com/courses/shaping-up-with-angular-js/level/1/section/1/video/1)http://campus.codeschool.com/courses/shaping-up-with-angular-js/level/1/section/1/video/1
+
 API для погоды
 
 yandex (XML)
