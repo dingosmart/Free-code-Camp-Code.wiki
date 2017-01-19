@@ -45,3 +45,22 @@ gismeteo (XML)
 http://www.wunderground.com/weather/api/ они же weather.com они же поставляют погоду для гугла
 https://api.accuweather.com/ - лично мне нравится точность их прогнозов в приложении на android
 http://www.weather.ua/services/xml/ - открытый api без ограничений
+
+
+
+#Стандартные элементы: 
+### голова
+`<head>
+  <meta charset="UTF-8">
+  <title>Local Weather</title>
+  <link rel='stylesheet prefetch' href='http://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css'>
+  <link rel='stylesheet prefetch' href='https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css'>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+`
+### Футер
+`
+ <footer>
+    <p>Copyright © Alex Ponomariov 2017. All Rights Reserved</p>
+  </footer>
+`
