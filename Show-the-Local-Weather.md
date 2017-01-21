@@ -5,7 +5,7 @@ program: http://codepen.io/Ponomariov/pen/appZQW
 Build a CodePen.io app that successfully reverse-engineers this: http://codepen.io/AdventureBear/full/yNBJRj.
 
 #Rules/ Правила
-1. Don't look at the example project's code on CodePen. Figure it out for yourself.
+1. Don't look at the example project's code on CodePen. Figure it out for yourself.(Ага, ага :]...)
 2. You may use whichever libraries or APIs you need.
 3. Reverse engineer the example project's functionality, and also feel free to personalize it.
 
@@ -26,7 +26,8 @@ Total:
 
 #почитать - посмотреть
 [angular](http://campus.codeschool.com/courses/shaping-up-with-angular-js/level/1/section/1/video/1)http://campus.codeschool.com/courses/shaping-up-with-angular-js/level/1/section/1/video/1
-
+#работающий прототип:
+http://codepen.io/jtan3/pen/wgKzRZ
 
 Для просмотра JSON  данных надо установить расширение в гугл хроме https://github.com/gildas-lormeau/JSONView-for-Chrome [просмоторщик JSON](https://github.com/gildas-lormeau/JSONView-for-Chrome)
 API для погоды
