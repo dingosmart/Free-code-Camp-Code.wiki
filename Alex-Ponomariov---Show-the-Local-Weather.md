@@ -13,7 +13,34 @@ Build a CodePen.io app that successfully reverse-engineers this: http://codepen.
 
 [Codepen project](http://codepen.io/Ponomariov/pen/VPPNLx)
 
+***
 
+#Дополнительно, что можно использовать:
+Видео как всё собрать https://www.youtube.com/watch?v=dzDxPXd28fM
+
+##API для погоды
+
+yandex (XML)
+
+статья с описанием - http://habrahabr.ru/post/233243/
+
+Поулчаем список городов http://weather.yandex.ru/static/cities.xml https://pogoda.yandex.ru/static/cities.xml
+
+По id города получаем погоду http://export.yandex.ru/weather-ng/forecasts/27612.xml?
+
+скрипт реализации грабинга http://maarkus.ru/prognoz-pogody-dlya-sajta-cherez-api-yandeksa/
+
+gismeteo (XML)
+
+Закрытый API который можно раскрутить через моб. приложение В качестве базового урла используется http://services.gismeteo.ru/inform-service/
+
+Остальные сайты
+
+http://www.wunderground.com/weather/api/ они же weather.com они же поставляют погоду для гугла
+https://api.accuweather.com/ - лично мне нравится точность их прогнозов в приложении на android
+http://www.weather.ua/services/xml/ - открытый api без ограничений
+
+#собственно код
 ## HTML
 `<body ng-app="Weather">
   <div class="container" ng-controller="MainCtrl">
@@ -76,7 +103,7 @@ Build a CodePen.io app that successfully reverse-engineers this: http://codepen.
    `
 
 ## CSS
-`body {
+body {
   font-family: 'Roboto';
   color: #fff;
   background-color: #161616;
@@ -468,11 +495,11 @@ div.hide {
     opacity: 0.2;
   }
 }
-`
+
 
 ## JS
 
-`/*
+/*
 Note this example will work only over
 http and NOT https because of a http resource used below.
 */
@@ -562,45 +589,6 @@ app.controller('MainCtrl', function($scope, WeatherApi) {
   }
   
   
-});`
+});
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-#Дополнительно, что можно использовать:
-Видео как всё собрать https://www.youtube.com/watch?v=dzDxPXd28fM
-
-API для погоды
-
-yandex (XML)
-
-статья с описанием - http://habrahabr.ru/post/233243/
-
-Поулчаем список городов http://weather.yandex.ru/static/cities.xml https://pogoda.yandex.ru/static/cities.xml
-
-По id города получаем погоду http://export.yandex.ru/weather-ng/forecasts/27612.xml?
-
-скрипт реализации грабинга http://maarkus.ru/prognoz-pogody-dlya-sajta-cherez-api-yandeksa/
-
-gismeteo (XML)
-
-Закрытый API который можно раскрутить через моб. приложение В качестве базового урла используется http://services.gismeteo.ru/inform-service/
-
-Остальные сайты
-
-http://www.wunderground.com/weather/api/ они же weather.com они же поставляют погоду для гугла
-https://api.accuweather.com/ - лично мне нравится точность их прогнозов в приложении на android
-http://www.weather.ua/services/xml/ - открытый api без ограничений
