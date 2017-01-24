@@ -27,3 +27,6 @@ Build a CodePen.io app that successfully reverse-engineers this: https://codepen
 #Hints:
 
 Here's an entry on using Wikipedia's API: http://www.mediawiki.org/wiki/API:Main_page.
+
+#Result
+http://codepen.io/Ponomariov/pen/LxjYVa
